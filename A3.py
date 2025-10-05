@@ -1,0 +1,9 @@
+import array as arr
+
+arraynum = arr.array('i' , [1,2,3,4,5,6,7,8,9,2,2,2,2,2,2,2])
+print(arraynum)
+
+print(arraynum.count(2))
+
+arraynum.reverse()
+print(arraynum)
